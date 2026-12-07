@@ -38,14 +38,13 @@ I'm **Jaswanth Sanikommu**, a Computer Science student specializing in **Artific
 
 ## GitHub Activity
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SanikommuJaswanthReddy&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=9B5CFF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanikommuJaswanthReddy&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Top languages"/>
+  <img src="https://img.shields.io/github/followers/SanikommuJaswanthReddy?label=Followers&style=for-the-badge&logo=github&color=161B22" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/SanikommuJaswanthReddy?label=Total%20Stars&style=for-the-badge&logo=github&color=161B22" alt="GitHub stars"/>
+  <img src="https://img.shields.io/github/repo-size/SanikommuJaswanthReddy/SanikommuJaswanthReddy?label=Profile%20Repo&style=for-the-badge&logo=github&color=161B22" alt="Profile repository size"/>
 </div>
+<br/>
 <div align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=SanikommuJaswanthReddy&hide_border=true&background=0D1117&ring=00D9FF&fire=9B5CFF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak"/>
-</div>
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanikommuJaswanthReddy&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=9B5CFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=SanikommuJaswanthReddy&hide_border=true&background=0D1117&ring=00D9FF&fire=9B5CFF&currStreakLabel=00D9FF&currStreakNum=EAF7FF&sideLabels=C9D1D9&sideNums=EAF7FF&dates=8B949E&stroke=30363D" alt="GitHub contribution streak"/>
 </div>
 
 ---
