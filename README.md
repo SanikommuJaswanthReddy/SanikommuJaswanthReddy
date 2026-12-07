@@ -3,7 +3,7 @@
   <img src="./assets/profile-banner.svg" width="100%" alt="Jaswanth Sanikommu — AI and Machine Learning Developer" />
   <h3>Building intelligent systems. Learning by creating.</h3>
   <a href="https://github.com/SanikommuJaswanthReddy"><img src="https://img.shields.io/badge/GitHub-SanikommuJaswanthReddy-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/sanikommujaswanthreddy/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </div>
 
 ---
