@@ -9,7 +9,7 @@
 ---
 
 ## About Me
-I'm **Jaswanth Sanikommu**, a Computer Science student specializing in **Artificial Intelligence and Machine Learning**.
+I'm **Sanikommu Jaswanth Reddy**, a Computer Science student specializing in **Artificial Intelligence and Machine Learning**.
 - Exploring artificial intelligence, machine learning, deep learning, and generative AI.
 - Interested in LLM applications, retrieval-augmented generation, and intelligent software.
 - Learning by building practical applications and experimenting with new technologies.
